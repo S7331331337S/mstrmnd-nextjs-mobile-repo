@@ -68,7 +68,7 @@ export function RecentlyShipped() {
           <header className="relative z-10 mt-auto w-full">
             <h3 className="m-0 text-xl font-medium tracking-tight">Containers</h3>
             <p className="m-0 mt-1 max-w-72 text-sm text-gray-900">
-              Run production workloads in isolated containers on Vercel.
+              Run production workloads in isolated containers on Mstrmnd.
             </p>
           </header>
         </Link>

@@ -16,7 +16,7 @@ const stories: Story[] = [
     heading: "Build agents on infrastructure that thinks like them",
     headingStart: "lg:col-start-1",
     quoteLead: "Notion powers millions",
-    quoteRest: "of agent conversations daily on Vercel.",
+    quoteRest: "of agent conversations daily on Mstrmnd.",
     features: [
       "Durable Orchestration",
       "Sandboxed Environments",
@@ -30,7 +30,7 @@ const stories: Story[] = [
     heading: "Ship apps that scale from zero to millions instantly",
     headingStart: "lg:col-start-5",
     quoteLead: "Zapier serves over 100 million",
-    quoteRest: "monthly website visits on Vercel.",
+    quoteRest: "monthly website visits on Mstrmnd.",
     features: [
       "Global Delivery",
       "Deployment Environments",
@@ -44,7 +44,7 @@ const stories: Story[] = [
     heading: "Host platforms that serve every customer",
     headingStart: "lg:col-start-1",
     quoteLead: "Mintlify powers documentation for over 20,000",
-    quoteRest: "companies on Vercel.",
+    quoteRest: "companies on Mstrmnd.",
     features: [
       "Tenant Isolation",
       "Domain Management",

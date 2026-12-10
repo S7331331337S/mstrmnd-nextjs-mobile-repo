@@ -6,7 +6,7 @@ export default function CatchAllPage({ params }: PageProps<"/[...slug]">) {
     <Suspense
       fallback={
         <MarketingStub
-          kicker="Vercel"
+          kicker="Mstrmnd"
           title="Loading"
           description="A stub route so header, footer, and homepage links prefetch instantly with Cache Components."
         />
@@ -32,7 +32,7 @@ async function CachedStub({
   return (
     <MarketingStub
       kicker={`/${slug.join("/")}`}
-      title={title || "Vercel"}
+      title={title || "Mstrmnd"}
       description="A stub route so header, footer, and homepage links prefetch instantly with Cache Components."
     />
   );

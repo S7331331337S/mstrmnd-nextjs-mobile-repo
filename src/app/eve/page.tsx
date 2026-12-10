@@ -6,7 +6,7 @@ export default async function EvePage() {
     <MarketingStub
       kicker="Agent Stack"
       title="eve"
-      description="A framework for building durable agents on Vercel."
+      description="A framework for building durable agents on Mstrmnd."
     />
   );
 }

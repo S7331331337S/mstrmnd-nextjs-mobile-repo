@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import { ButtonLink } from "@/components/button";
+import { MSTRMND_MARK_PATH } from "@/components/mstrmnd-logo";
 import { cn } from "@/lib/cn";
 
 const capabilities = [
   {
     title: "For coding agents",
-    detail: "to deploy in their native language, with Vercel's API, CLI, MCP, and Skills.",
+    detail: "to deploy in their native language, with Mstrmnd's API, CLI, MCP, and Skills.",
   },
   {
     title: "To ship apps and agents",
@@ -35,7 +36,7 @@ export function Hero() {
                 className="absolute top-1/2 left-1/2 h-[18%] w-[18%] -translate-x-1/2 -translate-y-1/2 text-gray-1000 opacity-90"
                 viewBox="0 0 115 100"
               >
-                <path fill="currentColor" d="M57.5 0 115 100H0z" />
+                <path fill="currentColor" d={MSTRMND_MARK_PATH} />
               </svg>
             </div>
           </div>

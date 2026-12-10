@@ -4,15 +4,14 @@ export function AnnouncementBar() {
   return (
     <div className="relative z-10 flex min-h-12 w-full items-center justify-center pb-4 lg:py-3">
       <div className="flex flex-wrap items-center justify-center gap-2.5 px-4 text-center text-sm">
-        <p className="m-0 text-gray-1000">Ship 26 is coming to SF</p>
+        <p className="m-0 text-gray-1000">Introducing Mstrmnd</p>
         <ButtonLink
-          href="https://vercel.fyi/qqAGIC2"
+          href="/about"
           variant="primary"
           size="sm"
           className="!rounded-full gap-1"
-          external
         >
-          Get your ticket
+          Learn more
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
             <path
               fill="currentColor"

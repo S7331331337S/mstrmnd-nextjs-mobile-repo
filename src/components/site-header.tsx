@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ButtonLink } from "@/components/button";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { VercelLogo } from "@/components/vercel-logo";
+import { MstrmndLogo } from "@/components/mstrmnd-logo";
 import { cn } from "@/lib/cn";
 import { productMenu, resourceMenu, type NavGroup } from "@/lib/site";
 
@@ -93,11 +93,11 @@ export function SiteHeader() {
       <div className="page-width flex h-full items-center gap-3">
         <Link
           href="/"
-          aria-label="Vercel"
+          aria-label="Mstrmnd"
           className="-ml-2 inline-flex items-center p-2"
           onClick={() => setOpen(null)}
         >
-          <VercelLogo />
+          <MstrmndLogo height={20} wordmark />
         </Link>
 
         <nav

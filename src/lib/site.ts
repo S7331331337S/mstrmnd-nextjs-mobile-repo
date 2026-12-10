@@ -1,6 +1,6 @@
 export const site = {
-  name: "Vercel",
-  title: "Agentic Infrastructure - Vercel",
+  name: "Mstrmnd",
+  title: "Agentic Infrastructure - Mstrmnd",
   description: "The autonomous stack for every app and agent.",
 };
 
@@ -43,8 +43,8 @@ export const productMenu: NavGroup[] = [
     title: "Tools",
     links: [
       { href: "/frameworks/nextjs", label: "Next.js" },
-      { href: "/agent", label: "Vercel Agent" },
-      { href: "/plugin", label: "Vercel Plugin" },
+      { href: "/agent", label: "Mstrmnd Agent" },
+      { href: "/plugin", label: "Mstrmnd Plugin" },
       { href: "/domains", label: "Domains", external: true },
       { href: "https://v0.app", label: "v0", external: true },
     ],
@@ -79,11 +79,7 @@ export const resourceMenu: NavGroup[] = [
       { href: "/marketplace", label: "Marketplace" },
       { href: "/partners/solution-partners", label: "Partner Finder" },
       { href: "/partners/aws", label: "AWS" },
-      {
-        href: "https://community.vercel.com/",
-        label: "Community",
-        external: true,
-      },
+      { href: "/community", label: "Community" },
     ],
   },
 ];
@@ -122,9 +118,9 @@ export const footerColumns: NavGroup[] = [
   {
     title: "Tools",
     links: [
-      { href: "/drop", label: "Vercel Drop", badge: "New" },
-      { href: "/agent", label: "Vercel Agent" },
-      { href: "/plugin", label: "Vercel Plugin", badge: "New" },
+      { href: "/drop", label: "Mstrmnd Drop", badge: "New" },
+      { href: "/agent", label: "Mstrmnd Agent" },
+      { href: "/plugin", label: "Mstrmnd Plugin", badge: "New" },
       { href: "/frameworks/nextjs", label: "Next.js" },
       { href: "/domains", label: "Domains" },
     ],
@@ -156,7 +152,7 @@ export const footerColumns: NavGroup[] = [
       { href: "/marketplace", label: "Marketplace" },
       { href: "/templates", label: "Templates" },
       { href: "/partners/solution-partners", label: "Partner Finder" },
-      { href: "/partners/aws", label: "Vercel + AWS" },
+      { href: "/partners/aws", label: "Mstrmnd + AWS" },
     ],
   },
   {
