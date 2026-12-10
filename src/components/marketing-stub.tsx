@@ -24,7 +24,7 @@ export function MarketingStub({
         </ButtonLink>
       </div>
       <p className="mt-10 text-sm text-gray-900">
-        This is a visual recreation of vercel.com for a Next.js 16 demo.{" "}
+        This Mstrmnd page is coming soon.{" "}
         <Link href="/" className="underline underline-offset-4">
           Return to the homepage
         </Link>

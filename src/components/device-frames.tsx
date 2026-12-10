@@ -14,7 +14,7 @@ function WindowChrome({ title }: { title: string }) {
 export function NotionFrame() {
   return (
     <div className="overflow-hidden rounded-lg bg-background-100 shadow-border">
-      <WindowChrome title="notion.ai / agent" />
+      <WindowChrome title="agents.acme.ai / agent" />
       <div className="grid min-h-[280px] grid-cols-[88px_1fr] sm:min-h-[360px] sm:grid-cols-[160px_1fr]">
         <aside className="border-r border-[var(--gray-alpha-200)] bg-background-200 p-3">
           <div className="mb-4 h-3 w-16 rounded bg-[var(--gray-alpha-200)]" />
@@ -60,7 +60,7 @@ export function NotionFrame() {
 export function ZapierFrame() {
   return (
     <div className="overflow-hidden rounded-lg bg-background-100 shadow-border">
-      <WindowChrome title="zapier.com / production" />
+      <WindowChrome title="shop.acme.com / production" />
       <div className="relative min-h-[280px] overflow-hidden p-5 sm:min-h-[360px]">
         <div className="absolute inset-x-8 top-1/2 h-px bg-[var(--gray-alpha-400)]" />
         <div className="relative grid h-full grid-cols-3 items-center gap-3">
@@ -126,7 +126,7 @@ export function MintlifyFrame() {
             platform.
           </p>
           <div className="mt-4 overflow-hidden rounded-md bg-[#0a0a0a] p-3 font-mono text-[11px] text-[#ededed]">
-            <span className="text-gray-800">$</span> vercel domains add docs.acme.dev
+            <span className="text-gray-800">$</span> mstrmnd domains add docs.acme.dev
           </div>
         </div>
       </div>

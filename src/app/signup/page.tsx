@@ -6,7 +6,7 @@ export default async function SignupPage() {
     <MarketingStub
       kicker="Account"
       title="Sign Up"
-      description="Create a Vercel account and ship your first app or agent in minutes."
+      description="Create a Mstrmnd account and ship your first app or agent in minutes."
     />
   );
 }
