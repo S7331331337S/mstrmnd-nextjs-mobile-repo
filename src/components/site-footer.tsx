@@ -36,7 +36,7 @@ export function SiteFooter() {
         <div className="flex items-center gap-3">
           <MstrmndLogo height={16} />
           <p className="m-0 text-xs">
-            &copy; {new Date().getFullYear()} Mstrmnd. All rights reserved.
+            &copy; 2026 Mstrmnd. All rights reserved.
           </p>
         </div>
         <div className="flex items-center gap-4">
