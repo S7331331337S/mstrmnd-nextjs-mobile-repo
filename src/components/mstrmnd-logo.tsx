@@ -27,10 +27,15 @@ export function MstrmndMark({
 export function MstrmndLogo({
   className,
   height = 18,
+  wordmark = false,
 }: {
   className?: string;
   height?: number;
+  wordmark?: boolean;
 }) {
+  if (!wordmark) {
+    return <MstrmndMark height={height} className={className} />;
+  }
   return (
     <span className={cn("inline-flex items-center gap-2", className)}>
       <MstrmndMark height={height} />
